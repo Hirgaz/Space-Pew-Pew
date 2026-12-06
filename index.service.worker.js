@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796578412|1762544';
+const CACHE_VERSION = '1796581424|1618676';
 /** @type {string} */
 const CACHE_PREFIX = 'Space Pew-Pew-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
